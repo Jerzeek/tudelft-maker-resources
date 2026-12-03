@@ -36,7 +36,8 @@ The Model Making and Machine Lab (PMB) at the IDE faculty is a large workshop wi
 
 The workshop and the materials shop are open Monday to Friday, 8:30–12:30 and 13:30–17:00. The staff take a coffee break at 10:00 and 15:15: the shop is closed then, but you can keep working.
 
-![Floor plan of the PMB, showing the digital lab, the machine areas and the 3D printers](./floor-plan.png)
+![Floor plan of the PMB after the 2025 remodel, showing the metalworking area, the lathes and milling machines, the digital lab, the 3D printers and the entrance](./floor-plan.png)
+*Floor plan after the 2025 remodel. Image: TU Delft.*
 
 ## Facilities
 
@@ -52,7 +53,7 @@ The workshop and the materials shop are open Monday to Friday, 8:30–12:30 and 
 - Vacuum forming (sheets of 250, 350, 500 and 800 mm square; you only pay for the material)
 - Sewing (two sewing machines)
 - Digital Lab at the back of the PMB for working with electronics (six soldering stations, power supplies, a function generator, multimeters)
-- Spray painting, in a room made for it (*verfruimte* on the plan)
+- Spray painting, in a room made for it (the paint booth on the plan)
 - Glass bead blasting
 - Welding of steel, aluminium and stainless steel (done by PMB staff; currently no training available)
 - CNC milling (done by PMB staff; currently no training available)
