@@ -1,6 +1,7 @@
 ---
 title: "Sandblasting cabinet"
+summary: "A cabinet for glass bead blasting."
 space: ide-pmb
 skills: [finishing]
-lastReviewed: 2025-03-01
+lastReviewed: 2026-12-03
 ---

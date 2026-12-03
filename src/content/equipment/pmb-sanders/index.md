@@ -2,5 +2,5 @@
 title: "Sanding machines"
 space: ide-pmb
 skills: [woodworking, finishing]
-lastReviewed: 2025-03-01
+lastReviewed: 2026-12-03
 ---
