@@ -4,6 +4,6 @@ summary: "For measuring, cutting, bending, drilling and connecting sheet steel."
 space: ide-pmb
 skills: [metalworking]
 training: required
-trainingNotes: "Follow the PMB training workshop first. Form a group of 2 to 6 people and ask at the PMB for dates."
-lastReviewed: 2025-03-01
+trainingNotes: "Ask at the PMB for an instruction before you use these tools."
+lastReviewed: 2026-12-03
 ---

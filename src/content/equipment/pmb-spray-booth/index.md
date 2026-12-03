@@ -1,7 +1,7 @@
 ---
 title: "Spray painting room"
-summary: "A separate room for spray painting (verfruimte on the floor plan)."
+summary: "A separate room for spray painting (the paint booth on the floor plan). A face mask is recommended."
 space: ide-pmb
 skills: [finishing]
-lastReviewed: 2025-03-01
+lastReviewed: 2026-12-03
 ---
